@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>口腔×AI 文献日报 · 2026-12-18</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f7f9; --surface:#ffffff; --border:#e5e8ec; --border-soft:#eef0f3;
+    --text:#1a2233; --text-2:#4a5568; --text-3:#8b95a5;
+    --s:#b8860b; --s-bg:#fff8e6; --s-line:#d4a017;
+    --a:#2563eb; --a-bg:#eef4ff; --a-line:#3b82f6;
+    --b:#0f8a5f; --b-bg:#eafaf2; --b-line:#10b981;
+    --c:#6b7280; --c-bg:#f3f4f6; --c-line:#9ca3af;
+    --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px;}
+  header.hero{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;padding:52px 0 44px;}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:2px;color:#93c5fd;text-transform:uppercase;}
+  h1{font-size:30px;font-weight:800;margin-top:8px;letter-spacing:-.5px;}
+  h1 .hl{color:#fbbf24;}
+  .sub{color:#cbd5e1;margin-top:8px;font-size:15px;font-weight:300;}
+  .meta-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;}
+  .meta{font-family:var(--mono);font-size:12px;color:#e2e8f0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:6px;padding:5px 11px;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 8px;}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 10px;text-align:center;margin-top:-70px;box-shadow:0 6px 18px rgba(15,23,42,.08);}
+  .stat .num{font-family:var(--mono);font-size:26px;font-weight:700;}
+  .stat .lbl{font-size:11.5px;color:var(--text-3);margin-top:3px;}
+  .stat.s .num{color:var(--s);} .stat.a .num{color:var(--a);} .stat.b .num{color:var(--b);} .stat.c .num{color:var(--c);}
+  main{padding:36px 0 60px;}
+  .grade-head{display:flex;align-items:center;gap:12px;margin:34px 0 14px;}
+  .grade-head .badge{font-family:var(--mono);font-weight:700;font-size:14px;color:#fff;border-radius:7px;padding:4px 12px;letter-spacing:1px;}
+  .grade-head .desc{font-size:13px;color:var(--text-3);}
+  .badge.s{background:var(--s-line);} .badge.a{background:var(--a-line);} .badge.b{background:var(--b-line);} .badge.c{background:var(--c-line);}
+  .paper{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--c-line);border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.04);}
+  .paper.s{border-left-color:var(--s-line);background:var(--s-bg);}
+  .paper.a{border-left-color:var(--a-line);background:var(--a-bg);}
+  .paper.b{border-left-color:var(--b-line);background:var(--b-bg);}
+  .paper.c{border-left-color:var(--c-line);background:var(--c-bg);}
+  .paper .top{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;}
+  .paper .g{font-family:var(--mono);font-weight:700;font-size:12px;border-radius:5px;padding:2px 8px;color:#fff;letter-spacing:1px;}
+  .g.s{background:var(--s-line);} .g.a{background:var(--a-line);} .g.b{background:var(--b-line);} .g.c{background:var(--c-line);}
+  .paper .tags{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;}
+  .paper .tag{font-size:11px;color:var(--text-2);background:#fff;border:1px solid var(--border);border-radius:999px;padding:2px 9px;}
+  .paper h3{font-size:16.5px;font-weight:700;margin:10px 0 4px;line-height:1.4;letter-spacing:-.2px;}
+  .paper .src{font-family:var(--mono);font-size:12px;color:var(--text-3);}
+  .paper .src a{color:var(--a);text-decoration:none;}
+  .paper .src a:hover{text-decoration:underline;}
+  .paper .fields{margin-top:12px;display:grid;gap:7px;}
+  .paper .f{font-size:13.5px;color:var(--text-2);}
+  .paper .f b{color:var(--text);font-weight:600;}
+  .paper .f.limit b{color:#9a3412;}
+  .tip{background:#fff;border:1px dashed #f59e0b;border-radius:12px;padding:18px 22px;margin-top:10px;}
+  .tip .tt{font-weight:800;color:#b45309;font-size:14px;}
+  .tip ul{margin:8px 0 0 18px;font-size:13.5px;color:var(--text-2);}
+  .tip li{margin-bottom:8px;}
+  footer{background:var(--surface);border-top:1px solid var(--border);padding:28px 0 46px;text-align:center;color:var(--text-3);font-size:12.5px;}
+  footer .mono{font-family:var(--mono);}
+  footer .src-note{margin-top:8px;font-size:11.5px;color:var(--text-3);}
+  @media(max-width:640px){ .stats{grid-template-columns:repeat(2,1fr);} .stat{margin-top:0;} main{padding-top:20px;} h1{font-size:24px;} }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Dental × AI Literature Daily</div>
+    <h1>口腔 × AI <span class="hl">文献日报</span></h1>
+    <div class="sub">口腔医学与人工智能交叉领域 · 高质量文献精选</div>
+    <div class="meta-row">
+      <span class="meta">📅 2026-12-18</span>
+      <span class="meta">🔍 PubMed</span>
+      <span class="meta">📚 今日收录 10 篇 + 1 条行业速递</span>
+      <span class="meta">⭐ 重点：口扫/CBCT 邻面分割真实度、全景片牙位编号、三维髁突分割、LLM 口腔教育证据</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat s"><div class="num">0</div><div class="lbl">S 级 · 重磅</div></div>
+    <div class="stat a"><div class="num">1</div><div class="lbl">A 级 · 重要</div></div>
+    <div class="stat b"><div class="num">6</div><div class="lbl">B 级 · 有价值</div></div>
+    <div class="stat c"><div class="num">3</div><div class="lbl">C 级 · 参考</div></div>
+  </div>
+</div>
+
+<main class="wrap">
+<div class="grade-head"><span class="badge a">A 级</span><span class="desc">权威期刊高相关原创研究 / 大样本或关键验证 · 今日新增 1 篇</span></div>
+
+<div class="paper a"><div class="top"><span class="g a">A</span><div class="tags"><span class="tag">数字化</span><span class="tag">影像</span><span class="tag">器械/设备</span><span class="tag">AI/算法</span></div></div><h3>AI 牙冠分割的盲区：口扫、CBCT 与融合模型在不同拥挤度下的邻面真实度</h3><div class="src">J Dent · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43198880/">PMID 43198880</a></div><div class="fields"><div class="f"><b>研究目的</b>：评估 AI 分割口扫（IOS）、CBCT 与 IOS-CBCT 融合数据在四种下颌前牙拥挤度下的邻面、外表面与全冠真实度。</div><div class="f"><b>研究设计 + 样本</b>：体外研究；20 个 3D 打印下颌模型（计划 Little 不齐指数 0 / 1.38–2.80 / 4.42–5.33 / 7.89–9.76 mm，各 n=5），每模型 6 颗前牙（120 牙位）；四种流程：IOS-only、CBCT-only、融合、融合+邻面手动调整；RMS 误差与有符号偏差用广义估计方程分析。</div><div class="f"><b>核心结果</b>：IOS-only 与融合模型邻面 RMS（0.13–0.19 mm）为外表面 RMS 的 3.5–4.2 倍，但被全冠 RMS 掩盖；IOS-only/fused 外表面 RMS 最低（0.03–0.05 mm），CBCT-only 高 3.7–6.2 倍（P&lt;0.001）；CBCT-only 仅在理想/轻度拥挤时邻面 RMS 低 20–32%（P≤0.047），敏感性分析仅部分支持；中/重度拥挤无显著差异；IOS/融合高估邻面轮廓 +0.09 mm，手动调整低估 -0.06 mm。</div><div class="f limit"><b>局限</b>：体外模型研究，非真实口腔环境；CBCT-only 邻面优势对按牙弓聚类敏感；未评估临床操作工作流与成本。</div></div></div>
+
+<div class="grade-head"><span class="badge b">B 级</span><span class="desc">中等期刊相关研究 / 系统综述 / 有价值的方法学工作 · 今日新增 6 篇</span></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">影像</span><span class="tag">数字化</span><span class="tag">深度学习</span><span class="tag">器械/设备</span></div></div><h3>ToothmapNet：全景片自动牙位编号——结构化标志点定位与外部验证</h3><div class="src">J Imaging Inform Med · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43199710/">PMID 43199710</a></div><div class="fields"><div class="f"><b>研究目的</b>：开发支持 FDI 牙位编号并可显式识别缺失牙位的全景片结构化标志点定位方法（ToothmapNet），用于牙位级结构化报告，并进行外部验证。</div><div class="f"><b>研究设计 + 样本</b>：回顾性开发研究；6390 张全景片（患者级分组）；模型 = 多分辨率特征提取 + 牙弓关系建模 + 32 通道标志点热图回归 + 牙存在分支；内部测试 639 张（17,488 个在位牙位）；外部无微调验证 OdontoAI 与 DENTEX 标注子集；评估标志点定位、存在分类、联合编号准确率与推理耗时。</div><div class="f"><b>核心结果</b>：内部测试 PCK@10‰ 0.9741、PCK@5‰ 0.8517，NME 0.0034；牙存在 F1 0.9941；联合存在-定位准确率 98.28%（95% CI 97.98–98.58%）；外部点-多边形准确率 OdontoAI 96.74%（95% CI 96.40–97.05%）、DENTEX 94.68%（93.79–95.51%）；ONNX 模型与推理代码已开源。</div><div class="f limit"><b>局限</b>：回顾性研究；仅恒牙；无患者标识的影像无法患者级分组；需前瞻多中心与真实工作流评估后才能临床使用。</div></div></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">影像</span><span class="tag">颌面外科</span><span class="tag">深度学习</span><span class="tag">器械/设备</span></div></div><h3>边缘增强三分支神经网络 T-Net 自动分割 CBCT 下颌髁突</h3><div class="src">J Stomatol Oral Maxillofac Surg · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43198667/">PMID 43198667</a></div><div class="fields"><div class="f"><b>研究目的</b>：开发边缘增强三分支神经网络（T-Net）提高颞下颌关节髁突 CBCT 自动分割精度。</div><div class="f"><b>研究设计 + 样本</b>：回顾性；254 例患者 CBCT，裁剪后 508 个髁突（318 正常、190 异常），训练/验证/测试 304/102/102；专家手动分割为金标准；与 3D U-Net、Attention U-Net、Swin UNETR、V-Net 比较 Dice、IoU、准确率、精确率、F1、敏感性及髁突体积/表面积/头长宽高 MAE 与耗时。</div><div class="f"><b>核心结果</b>：T-Net 在正常和异常髁突的 Dice、IoU、准确率、F1、敏感性均显著优于其余 4 个网络（p&lt;0.001），两组间无差异（p&gt;0.05）；3D 形态最接近金标准（p&gt;0.05）；体积、表面积、髁突头宽度 MAE 显著更低（p&lt;0.05）；分割耗时 0.39±0.15 s vs 人工 745.80±162.35 s。</div><div class="f limit"><b>局限</b>：单中心回顾性、无外部数据集验证；仅髁突骨性分割，未含关节盘/肌肉等结构；未评估下游临床工作流。</div></div></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">大语言模型</span><span class="tag">AI/算法</span><span class="tag">修复</span></div></div><h3>大语言模型聊天机器人在口腔教育中的表现：系统综述与 Meta 分析（AAP 修复专委会报告）</h3><div class="src">J Prosthet Dent · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43199308/">PMID 43199308</a></div><div class="fields"><div class="f"><b>研究目的</b>：评估 LLM 聊天机器人在口腔教育中相对口腔学生、住院医、教师及标准答案的准确性、可靠性与一致性。</div><div class="f"><b>研究设计 + 样本</b>：系统综述 + 随机效应 Meta 分析（PRISMA）；检索 PubMed/MEDLINE、Scopus、Embase、Cochrane；纳入 74 项口腔教育中聊天机器人表现研究；JBI 准实验研究质量评价；对可比准确率数据做随机效应合并。</div><div class="f"><b>核心结果</b>：准确率 0–100%，取决于聊天机器人、考试、学科与题型；GPT 系列在标准化口腔知识测评的合并准确率 75.8%（95% CI 65.9–83.6%，I²=97.4%）；与人类对照的表现不一致；回答一致性从差到近乎完美；完整性与安全性结局很少报告。</div><div class="f limit"><b>局限</b>：异质性极高（I²=97.4%）、研究设计与对照差异大；完整性与安全性结局少报；现有证据不支持无监督地把聊天机器人当权威学习资源。</div></div></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">正畸</span><span class="tag">AI/算法</span><span class="tag">临床预测</span></div></div><h3>机器学习预测安氏 II 类错颌正畸治疗后的复发</h3><div class="src">Prog Orthod · 12-17 · <a href="https://pubmed.ncbi.nlm.nih.gov/43203309/">PMID 43203309</a></div><div class="fields"><div class="f"><b>研究目的</b>：开发预测安氏 II 类错颌治疗后复发的机器学习模型，并识别主要预测因子。</div><div class="f"><b>研究设计 + 样本</b>：回顾性研究；300 例完成 II 类治疗患者，基线/去托槽/去托槽后 2 年记录；收集 Björk 头影测量、覆盖/覆颌、磨牙/尖牙关系、人口学与治疗方式；复发 = 去托槽至 2 年覆盖增加 &gt;0.7 mm；训练折内多重特征选择（频率排序 + XGBoost 重要性 + 随机前向选择）；XGBoost/LightGBM 类别加权损失 + 加权集成/堆叠；SHAP 与置换重要性解释。</div><div class="f"><b>核心结果</b>：35% 患者复发；覆盖/覆颌及变化量最有信息量；逻辑回归判别最佳 ROC-AUC 0.74±0.08、PR-AUC 0.62±0.08，随机森林 0.73±0.06，提升模型与集成约 0.66–0.67；分组置换显示覆盖相关预测因子贡献最大，覆颌相关较小且不稳定。</div><div class="f limit"><b>局限</b>：单中心回顾性；判别力中等（AUC 0.74）尚未达临床决策可用水平；无外部验证；复杂模型未优于逻辑回归，需更大队列与前瞻验证。</div></div></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">大语言模型</span><span class="tag">AI/算法</span></div></div><h3>大语言模型在中国口腔医学主治医师资格考试中的表现：横断面比较研究</h3><div class="src">JMIR Form Res · 12-17 · <a href="https://pubmed.ncbi.nlm.nih.gov/43204779/">PMID 43204779</a></div><div class="fields"><div class="f"><b>研究目的</b>：评估主流 LLM 在口腔医学主治医师（中级）资格考试模拟题上的准确性、一致性与错误模式。</div><div class="f"><b>研究设计 + 样本</b>：横断面比较研究；6 个主流 LLM 回答 400 道模拟题（基于口腔主治医师资格考试），3 轮独立测试；从准确率、一致性（ICC）、错误模式三维度量化；广义估计方程分析模型类别与题型对得分的固定效应；部分给分。</div><div class="f"><b>核心结果</b>：第一梯队（DeepSeek-V3.2、Gemini 3.0 Pro、Doubao-Seed-2.0-Pro）中位得分 310–320，ICC 0.73–0.79；基础知识准确率 &gt;80%，病例分析正确率约 50%（GEE 系数 -0.318，P&lt;0.001）；22 道无模型满分的病例题 Jaccard 相似度 0.30–0.83（部分 &gt;0.80，错误模式趋同）；三类答题模式：谨慎型（Gemini 3.0 Pro）、扩张型（Doubao-Seed-2.0-Pro、DeepSeek-V3.2）、低准确型（Qwen3.5-Plus）。</div><div class="f limit"><b>局限</b>：模拟题而非真实考试；未评估临床决策与真实病例；单一考试体系；模型版本迭代快，结论时效性有限。</div></div></div>
+
+<div class="paper b"><div class="top"><span class="g b">B</span><div class="tags"><span class="tag">临床预测</span><span class="tag">AI/算法</span></div></div><h3>结合社会经济因素的机器学习模型预测口腔癌死亡率</h3><div class="src">Laryngoscope · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43199775/">PMID 43199775</a></div><div class="fields"><div class="f"><b>研究目的</b>：开发并评估预测口腔癌死亡率的机器学习模型，识别临床、社会经济与医疗相关预测因素。</div><div class="f"><b>研究设计 + 样本</b>：回顾性队列；巴西圣保罗州多中心医院癌症登记 14,895 例（2000–2023 年诊断）；7 种监督 ML 算法，分层 70/30 训练-测试划分；评估区分度、校准、地理与时间泛化性，SHAP 解释特征重要性；遵循 TRIPOD+AI 报告。</div><div class="f"><b>核心结果</b>：CatBoost 综合最佳：AUC 0.81（95% CI 0.80–0.82），准确率 0.75，敏感性 0.79，特异性 0.67；重校准后校准良好；跨卫生区域稳定，时间验证 AUC 降至 0.73；肿瘤分期最重要，其次照护类型、性别、年龄、患者教育水平、诊断-治疗间隔；社会经济指标中社会脆弱性指数的收入/劳动成分权重最高；排除肿瘤变量模型仍 AUC 0.73。</div><div class="f limit"><b>局限</b>：回顾性登记数据、单州（巴西）；时间外部验证性能下降；社会经济变量粒度有限；需其他医疗体系外部验证。</div></div></div>
+
+<div class="grade-head"><span class="badge c">C 级</span><span class="desc">相关性中等或边缘 / 小样本 / 概念验证 · 今日新增 3 篇</span></div>
+
+<div class="paper c"><div class="top"><span class="g c">C</span><div class="tags"><span class="tag">大语言模型</span><span class="tag">AI/算法</span><span class="tag">临床预测</span></div></div><h3>多模态基础模型从儿童绘画评估牙科焦虑：112 幅绘画的验证研究</h3><div class="src">JMIR Form Res · 12-17 · <a href="https://pubmed.ncbi.nlm.nih.gov/43204860/">PMID 43204860</a></div><div class="fields"><div class="f"><b>研究目的</b>：评估通用多模态基础模型 Gemini 2.5 Flash 从儿童绘画中识别牙科焦虑（低/中/高）的表现，并与已验证的规则+机器学习混合流程比较。</div><div class="f"><b>研究设计 + 样本</b>：二次验证研究；112 幅 4–11 岁儿童绘画（来自 2 项既有研究，伦理批准 Pro00126348）；2 名校准全科牙医构建专家参考数据集，分歧由第 3 名牙医裁断；混合流程用目标检测+特征提取+聚类+规则评分；Gemini 2.5 Flash 经 API 调用，结构化提示（角色设定+评分细则+严格数值输出），temperature 0；评估标注者一致性（二次加权 kappa）、模型 5 次独立运行一致性（Fleiss κ）、与参考数据集一致性（准确率、混淆矩阵、Stuart-Maxwell 检验）。</div><div class="f"><b>核心结果</b>：标注者间一致性 substantial（Cohen κ=0.69, 95% CI 0.52–0.81）；FM 的具体分类表现因检索摘要截断未能完整提取，需查原文确认。</div><div class="f limit"><b>局限</b>：样本量小（112 幅）、二次分析、单一 FM 与提示设计；绘画来源为既往研究；未评估临床工作流与跨文化适用性。</div></div></div>
+
+<div class="paper c"><div class="top"><span class="g c">C</span><div class="tags"><span class="tag">口腔微生物</span><span class="tag">临床预测</span><span class="tag">AI/算法</span></div></div><h3>客观口臭与口腔气体负荷的唾液细菌信号：16 菌 panel 与预测模型评估</h3><div class="src">Oral Dis · 12-17 · <a href="https://pubmed.ncbi.nlm.nih.gov/43202656/">PMID 43202656</a></div><div class="fields"><div class="f"><b>研究目的</b>：识别与客观口臭（总 VSC 升高）相关的唾液细菌信号，评估其对口臭状态与口腔硫化物浓度的预测价值。</div><div class="f"><b>研究设计 + 样本</b>：横断面研究；102 名受试者非刺激唾液，实时 PCR 检测 16 种细菌；口臭 = 自述症状 + 总 VSC ≥ 性别特异性参考值；分析 panel 多样性、物种差异、相关聚类；重复嵌套交叉验证评估线性与 Transformer 预测模型。</div><div class="f"><b>核心结果</b>：口臭组 panel 丰富度更高，Shannon 多样性无差异；Eubacterium nodatum 富集（log 尺度 Bonferroni 校正 p&lt;0.001），校正年龄/性别/吸烟/口腔卫生后 OR 1.80（95% CI 1.33–2.43）；加入 E. nodatum 使 AUROC 0.53→0.66（0.54–0.76），嵌套选择器 0.65；线性气体模型 R² −2.41~0.18，嵌套选择器 −0.06~−0.02；Transformer 未优于线性模型。</div><div class="f limit"><b>局限</b>：横断面、n=102；16 菌目标 panel 覆盖有限；预测力不足以单独诊断；未做外部验证或纵向队列。</div></div></div>
+
+<div class="paper c"><div class="top"><span class="g c">C</span><div class="tags"><span class="tag">牙周</span><span class="tag">AI/算法</span><span class="tag">临床预测</span></div></div><h3>整合孟德尔随机化与转录组学识别慢性牙周炎 PANoptosis 相关候选基因</h3><div class="src">J Appl Genet · 12-16 · <a href="https://pubmed.ncbi.nlm.nih.gov/43199720/">PMID 43199720</a></div><div class="fields"><div class="f"><b>研究目的</b>：探索 PANoptosis（焦亡+凋亡+坏死性凋亡整合）在慢性牙周炎中的作用，并优先排序候选相关基因。</div><div class="f"><b>研究设计 + 样本</b>：整合 GSE16134/GSE10334 牙龈转录组与慢性牙周炎 GWAS；共表达分析、双样本孟德尔随机化（MR）与机器学习筛选 PANoptosis 相关基因（PRGs）；GSE10334 作为位点水平外部验证集（90 例患者 247 个位点，非 247 名独立个体），含患者聚类敏感性分析；通路与免疫微环境分析。</div><div class="f"><b>核心结果</b>：六基因候选特征（KLHL6、IGFLR1、C4A、STAP1、VIM、ALOX15B）在两个芯片队列一致上调；GSE10334 位点水平判别 AUC 0.895（患者聚类 bootstrap 95% CI 0.836–0.940）；MR 关联均未通过多重校正，仅为名义优先排序；通路/免疫分析提示细胞因子富集的 PANoptosis 机制背景，但未证实 PANoptosis 实际执行或细胞特异性调控。</div><div class="f limit"><b>局限</b>：MR 无因果证据；未做实验验证；位点非独立样本；属假设生成性候选，需体外/动物与前瞻临床验证。</div></div></div>
+
+  <!-- 行业速递 -->
+  <div class="tip">
+    <div class="tt">💡 行业速递</div>
+    <ul>
+<li><b>融资 · 新加坡全民牙科战略投资央山医疗：种植手术机器人 PlanT，投前估值 6 亿元</b>：2026-12-17 报道：东南亚最大私立口腔连锁新加坡全民牙科集团（Q&amp;M Dental, SGX: QC7）通过深圳全资子公司以 5000 万元人民币（约 740 万美元）收购上海央山医疗 7.69% 股权，投前估值 6 亿元；双方将战略合作，Q&amp;M 旗下新加坡/马来西亚/中国/泰国诊所网络将引入央山产品并共同拓展国际市场。央山医疗 2023 年成立，聚焦口腔及颌面外科手术机器人 + AI 算法；首款 PlanT 无遮挡口腔种植手术机器人 2026 年 2 月获 NMPA 三类医疗器械注册证，采用接触式（触觉）导航、零配准、抗光学干扰，亚毫米级精度，覆盖单颗、美学区、多颗、半口/全口无牙颌、即刻种植与骨增量，已进入上海九院、瑞尔口腔等机构。此前融资：天使轮蓝驰创投，Pre-A 山蓝/远毅/丹麓资本，Pre-A+ 爱迪特（301580）独家战略投资。政策端：2026 年 1 月国家医保局手术辅助操作类价格项目立项指南，二十余省落地「基础术式+专项加收」分档收费。信号：口腔手术机器人正从单产品注册走向「中国制造技术 + 海外产业渠道」的产业共生阶段。</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="mono">DENTAL × AI LITERATURE DAILY · 2026-12-18</div>
+    <div class="src-note">数据来源：PubMed E-utilities（近3天增量检索）· 分级依据期刊影响力 + 主题相关度 + 研究设计 · 摘要经 AI 简略提炼，详情以原文为准</div>
+  </div>
+</footer>
+</body>
+</html>
